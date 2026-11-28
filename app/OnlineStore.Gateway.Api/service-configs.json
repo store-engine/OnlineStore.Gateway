@@ -1,0 +1,45 @@
+[
+  //{
+  //  "name": "test",
+  //  "uri": "https://host.docker.internal:7002/api/test/graphql",
+  //  "schemaFileName": "./Schemas/Stitching_test.graphql",
+  //  "ignoreRootTypes": false
+  //},
+  {
+    "name": "authservice",
+    "schemaFileName": "",
+    "ignoreRootTypes": false
+  },
+  {
+    "name": "productservice",
+    "schemaFileName": "./Schemas/Stitching_products.graphql",
+    "ignoreRootTypes": false
+  },
+  //{
+  //  "name": "productservice",
+  //  "uri": "http://localhost:5002/api/product-service/graphql/",
+  //  "schemaFileName": "./Schemas/Stitching_products.graphql",
+  //  "ignoreRootTypes": false
+  //},
+  {
+    "name": "managerservice",
+    "schemaFileName": "",
+    "ignoreRootTypes": false
+  },
+  //{
+  //  "name": "managerservice",
+  //  "schemaFileName": "",
+  //  "ignoreRootTypes": false
+  //},
+  {
+    "name": "orderservice",
+    "schemaFileName": "",
+    "ignoreRootTypes": false
+  }
+  //{
+  //  "name": "orderservice",
+  //  "uri": "http://localhost:5004/api/order-service/graphql/",
+  //  "schemaFileName": "",
+  //  "ignoreRootTypes": false
+  //}
+]

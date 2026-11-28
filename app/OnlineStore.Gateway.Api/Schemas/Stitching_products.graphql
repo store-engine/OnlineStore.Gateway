@@ -1,0 +1,37 @@
+extend type ProductCartResponse {
+  # product: ProductResponse!
+    # @delegate(
+    #   schema: "productservice"
+    #   path: "productById(id: $fields:productId)"
+    # )
+    name: String!
+    @delegate(
+      schema: "productservice"
+      path: "productById(id: $fields:id).name"
+    )
+}
+
+# # do not use this
+# # it does not work
+# extend type Query {
+#   product2(request: GetProductRequestInput!): ProductResponse!
+#     @delegate(
+#       schema: "productservice"
+#       path: "product(request: $fields.request)"
+#   # product: ProductResponse!
+#   #   @delegate(
+#   #     schema: "productservice"
+#   #     path: "product(id: $fields:productId)"
+#     )
+# }
+
+# # do not use this
+# # it does not work
+# extend type Query {
+#   getProductById2(id: UUID!): ProductResponse
+#     @delegate(
+#       schema: "productservice"
+#       path: "product(request: { id: $arguments:id })"
+#     )
+# }
+
