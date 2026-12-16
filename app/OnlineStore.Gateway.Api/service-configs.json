@@ -26,11 +26,6 @@
     "schemaFileName": "",
     "ignoreRootTypes": false
   },
-  //{
-  //  "name": "managerservice",
-  //  "schemaFileName": "",
-  //  "ignoreRootTypes": false
-  //},
   {
     "name": "orderservice",
     "schemaFileName": "",
